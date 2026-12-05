@@ -1,9 +1,5 @@
 [
   {
-    "author": "Nelson Mandela",
-    "text": "\"The greatest glory in living lies not in never fa"
-  },
-  {
     "author": "Rocky Balboa",
     "text": "\"It's not about how hard you hit. It's about how h"
   },
@@ -118,5 +114,9 @@
   {
     "author": "Peter Drucker",
     "text": "\"The best way to predict the future is to create i"
+  },
+  {
+    "author": "Alvin Toffler",
+    "text": "\"The illiterate of the 21st century will not be th"
   }
 ]
