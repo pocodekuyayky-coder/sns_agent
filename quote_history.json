@@ -1,9 +1,5 @@
 [
   {
-    "author": "Jimmy Johnson",
-    "text": "\"The difference between ordinary and extraordinary"
-  },
-  {
     "author": "Mahatma Gandhi",
     "text": "\"The mind is everything. What you think you become"
   },
@@ -118,5 +114,9 @@
   {
     "author": "Henry David Thoreau",
     "text": "\"The price of anything is the amount of life you e"
+  },
+  {
+    "author": "Alan Kay",
+    "text": "\"The best way to predict the future is to invent i"
   }
 ]
