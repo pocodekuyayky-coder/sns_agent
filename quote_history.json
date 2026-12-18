@@ -1,9 +1,5 @@
 [
   {
-    "author": "Garry Kasparov",
-    "text": "\"It is better to try to do something and fail than"
-  },
-  {
     "author": "Steve Jobs",
     "text": "\"The only way to do great work is to love what you"
   },
@@ -118,5 +114,9 @@
   {
     "author": "Nelson Mandela",
     "text": "\"The greatest glory in living lies not in never fa"
+  },
+  {
+    "author": "J.K. Rowling",
+    "text": "\"It is our choices that show what we truly are, fa"
   }
 ]
