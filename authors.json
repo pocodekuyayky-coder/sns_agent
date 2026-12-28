@@ -1,0 +1,626 @@
+[
+ {
+  "name_en": "Eleanor Roosevelt",
+  "name_ja": "エレノア・ルーズベルト",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Oprah Winfrey",
+  "name_ja": "オプラ・ウィンフリー",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Maya Angelou",
+  "name_ja": "マヤ・アンジェロウ",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Helen Keller",
+  "name_ja": "ヘレン・ケラー",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Marie Curie",
+  "name_ja": "マリー・キュリー",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Amelia Earhart",
+  "name_ja": "アメリア・イアハート",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Coco Chanel",
+  "name_ja": "ココ・シャネル",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Audrey Hepburn",
+  "name_ja": "オードリー・ヘプバーン",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Mother Teresa",
+  "name_ja": "マザー・テレサ",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Rosa Parks",
+  "name_ja": "ローザ・パークス",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Jane Austen",
+  "name_ja": "ジェーン・オースティン",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Virginia Woolf",
+  "name_ja": "ヴァージニア・ウルフ",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "J.K. Rowling",
+  "name_ja": "J.K.ローリング",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Michelle Obama",
+  "name_ja": "ミシェル・オバマ",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Brené Brown",
+  "name_ja": "ブレネー・ブラウン",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Sheryl Sandberg",
+  "name_ja": "シェリル・サンドバーグ",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Ruth Bader Ginsburg",
+  "name_ja": "ルース・ベイダー・ギンズバーグ",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Florence Nightingale",
+  "name_ja": "フローレンス・ナイチンゲール",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Serena Williams",
+  "name_ja": "セリーナ・ウィリアムズ",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Anne Frank",
+  "name_ja": "アンネ・フランク",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Harriet Tubman",
+  "name_ja": "ハリエット・タブマン",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Simone de Beauvoir",
+  "name_ja": "シモーヌ・ド・ボーヴォワール",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Marilyn Monroe",
+  "name_ja": "マリリン・モンロー",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Ella Fitzgerald",
+  "name_ja": "エラ・フィッツジェラルド",
+  "gender": "f",
+  "region": "west"
+ },
+ {
+  "name_en": "Malala Yousafzai",
+  "name_ja": "マララ・ユスフザイ",
+  "gender": "f",
+  "region": "east"
+ },
+ {
+  "name_en": "Yoko Ono",
+  "name_ja": "オノ・ヨーコ",
+  "gender": "f",
+  "region": "east"
+ },
+ {
+  "name_en": "Naomi Osaka",
+  "name_ja": "大坂なおみ",
+  "gender": "f",
+  "region": "east"
+ },
+ {
+  "name_en": "Confucius",
+  "name_ja": "孔子",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Lao Tzu",
+  "name_ja": "老子",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Sun Tzu",
+  "name_ja": "孫子",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Mencius",
+  "name_ja": "孟子",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Buddha",
+  "name_ja": "ブッダ",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Mahatma Gandhi",
+  "name_ja": "マハトマ・ガンジー",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Rabindranath Tagore",
+  "name_ja": "ラビンドラナート・タゴール",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Dalai Lama",
+  "name_ja": "ダライ・ラマ",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Thich Nhat Hanh",
+  "name_ja": "ティク・ナット・ハン",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Bruce Lee",
+  "name_ja": "ブルース・リー",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Jack Ma",
+  "name_ja": "ジャック・マー",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Miyamoto Musashi",
+  "name_ja": "宮本武蔵",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Soichiro Honda",
+  "name_ja": "本田宗一郎",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Konosuke Matsushita",
+  "name_ja": "松下幸之助",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Akio Morita",
+  "name_ja": "盛田昭夫",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Kazuo Inamori",
+  "name_ja": "稲盛和夫",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Masayoshi Son",
+  "name_ja": "孫正義",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Ichiro Suzuki",
+  "name_ja": "イチロー",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Shohei Ohtani",
+  "name_ja": "大谷翔平",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Haruki Murakami",
+  "name_ja": "村上春樹",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Kakuzo Okakura",
+  "name_ja": "岡倉天心",
+  "gender": "m",
+  "region": "east"
+ },
+ {
+  "name_en": "Steve Jobs",
+  "name_ja": "スティーブ・ジョブズ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Winston Churchill",
+  "name_ja": "ウィンストン・チャーチル",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Nelson Mandela",
+  "name_ja": "ネルソン・マンデラ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Peter Drucker",
+  "name_ja": "ピーター・ドラッカー",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Alan Kay",
+  "name_ja": "アラン・ケイ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Abraham Lincoln",
+  "name_ja": "エイブラハム・リンカーン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Theodore Roosevelt",
+  "name_ja": "セオドア・ルーズベルト",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Franklin D. Roosevelt",
+  "name_ja": "フランクリン・ルーズベルト",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "John F. Kennedy",
+  "name_ja": "ジョン・F・ケネディ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Martin Luther King Jr.",
+  "name_ja": "マーティン・ルーサー・キング・ジュニア",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Albert Einstein",
+  "name_ja": "アルベルト・アインシュタイン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Thomas Edison",
+  "name_ja": "トーマス・エジソン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Nikola Tesla",
+  "name_ja": "ニコラ・テスラ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Isaac Newton",
+  "name_ja": "アイザック・ニュートン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Benjamin Franklin",
+  "name_ja": "ベンジャミン・フランクリン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Mark Twain",
+  "name_ja": "マーク・トウェイン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Oscar Wilde",
+  "name_ja": "オスカー・ワイルド",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Ralph Waldo Emerson",
+  "name_ja": "ラルフ・ワルド・エマーソン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Henry David Thoreau",
+  "name_ja": "ヘンリー・デイヴィッド・ソロー",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Walt Whitman",
+  "name_ja": "ウォルト・ホイットマン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Robert Frost",
+  "name_ja": "ロバート・フロスト",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Ernest Hemingway",
+  "name_ja": "アーネスト・ヘミングウェイ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Dr. Seuss",
+  "name_ja": "ドクター・スース",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Antoine de Saint-Exupéry",
+  "name_ja": "サン＝テグジュペリ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Victor Hugo",
+  "name_ja": "ヴィクトル・ユーゴー",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Leo Tolstoy",
+  "name_ja": "レフ・トルストイ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Johann Wolfgang von Goethe",
+  "name_ja": "ヨハン・ヴォルフガング・フォン・ゲーテ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Leonardo da Vinci",
+  "name_ja": "レオナルド・ダ・ヴィンチ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Vincent van Gogh",
+  "name_ja": "フィンセント・ファン・ゴッホ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Pablo Picasso",
+  "name_ja": "パブロ・ピカソ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Charlie Chaplin",
+  "name_ja": "チャールズ・チャップリン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Aristotle",
+  "name_ja": "アリストテレス",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Socrates",
+  "name_ja": "ソクラテス",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Marcus Aurelius",
+  "name_ja": "マルクス・アウレリウス",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Seneca",
+  "name_ja": "セネカ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Walt Disney",
+  "name_ja": "ウォルト・ディズニー",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Henry Ford",
+  "name_ja": "ヘンリー・フォード",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Warren Buffett",
+  "name_ja": "ウォーレン・バフェット",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Bill Gates",
+  "name_ja": "ビル・ゲイツ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Jeff Bezos",
+  "name_ja": "ジェフ・ベゾス",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Dale Carnegie",
+  "name_ja": "デール・カーネギー",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Stephen Covey",
+  "name_ja": "スティーブン・コヴィー",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Napoleon Hill",
+  "name_ja": "ナポレオン・ヒル",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Jim Rohn",
+  "name_ja": "ジム・ローン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Zig Ziglar",
+  "name_ja": "ジグ・ジグラー",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Tony Robbins",
+  "name_ja": "トニー・ロビンズ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Simon Sinek",
+  "name_ja": "サイモン・シネック",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Muhammad Ali",
+  "name_ja": "モハメド・アリ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Michael Jordan",
+  "name_ja": "マイケル・ジョーダン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Babe Ruth",
+  "name_ja": "ベーブ・ルース",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Vince Lombardi",
+  "name_ja": "ヴィンス・ロンバルディ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "John Wooden",
+  "name_ja": "ジョン・ウッデン",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Wayne Gretzky",
+  "name_ja": "ウェイン・グレツキー",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Arthur Ashe",
+  "name_ja": "アーサー・アッシュ",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "Bob Marley",
+  "name_ja": "ボブ・マーリー",
+  "gender": "m",
+  "region": "west"
+ },
+ {
+  "name_en": "John Lennon",
+  "name_ja": "ジョン・レノン",
+  "gender": "m",
+  "region": "west"
+ }
+]
